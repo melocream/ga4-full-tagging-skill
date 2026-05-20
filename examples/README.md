@@ -1,5 +1,19 @@
-# Examples
+# 예시 모음
 
-See `component-examples.tsx` for copy-paste patterns of every helper in `lib/gtag.ts`.
+`component-examples.tsx` 에 `lib/gtag.ts` 의 모든 헬퍼 복사·붙여넣기 패턴이 정리돼 있습니다.
 
-Each example is a tiny working component you can adapt to your project — no extra dependencies beyond Next.js + the templates in this skill.
+각 예시는 본인 컴포넌트에 그대로 적용 가능 — 이 스킬의 템플릿 외에 추가 의존성은 필요 없습니다.
+
+## 포함된 11가지 패턴
+
+1. 문의 CTA (Header / Hero / Footer / 인라인)
+2. 리드 폼 제출 성공
+3. 무료 진단 / 컨설팅 신청
+4. 제품 탐색 CTA
+5. 베타 / 대기명단 가입
+6. 사례 카드
+7. 블로그 글 진입 (useEffect)
+8. 외부 링크 (mailto, 외부 URL)
+9. 다운로드 (PDF, ZIP 등)
+10. 언어 전환
+11. 커스텀 이벤트 (sendEvent 직접 호출)
